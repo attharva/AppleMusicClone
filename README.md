@@ -1,5 +1,6 @@
 A tiny Apple music clone iOS app that fetches Apple’s Top 100 Most-Played Albums and shows a fast, cache-backed list with details, share, deep-link to Music, and favorites with filtering. Built to demonstrate SwiftUI + MVVM, typed networking, dependency injection, and basic XCTest.
 
+
 Features
 
 ✅ List of albums showing artwork, title, artist, and genre chips
@@ -23,6 +24,8 @@ Features
 ✅ XCTest: basic success & non-200 unit tests using URLProtocol stubbing
 
 ✅ Dark Mode & dynamic type friendly
+
+
 
 Tech Stack
 
